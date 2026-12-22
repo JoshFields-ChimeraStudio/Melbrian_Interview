@@ -1,0 +1,9 @@
+﻿body {
+}
+
+.card__specs {
+    display: block;
+    font-size: 13px;
+    opacity: .7;
+    margin-top: 2px;
+}

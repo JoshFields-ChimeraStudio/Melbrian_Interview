@@ -1,0 +1,122 @@
+[b-x0adpbawup] .section-services {
+    background-color: #F6FAFD;
+    padding: 100px 0 129px;
+}
+
+@media (max-width: 1023px) {
+    [b-x0adpbawup] .section-services {
+        padding-bottom: 70px;
+    }
+}
+
+@media (max-width: 575px) {
+    [b-x0adpbawup] .section-services {
+        padding-bottom: 50px;
+    }
+}
+
+[b-x0adpbawup] .section-services .section__head {
+    text-align: center;
+    font-size: 24px;
+    line-height: 1.67;
+    font-weight: 300;
+    margin-bottom: 94px;
+}
+
+@media (max-width: 1023px) {
+    [b-x0adpbawup] .section-services .section__head {
+        margin-bottom: 70px;
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 767px), screen and (max-width: 812px) and (orientation: landscape) {
+    [b-x0adpbawup] .section-services .section__head {
+        margin-bottom: 40px;
+        font-size: 20px;
+    }
+}
+
+[b-x0adpbawup] .section-services h2 {
+    font-weight: 900 !important;
+    letter-spacing: -0.03em;
+    line-height: 1.32;
+    margin-bottom: 3px;
+}
+
+[b-x0adpbawup] .section-services p {
+    opacity: .9;
+}
+
+[b-x0adpbawup] .services .services__items {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin: 0 -35px;
+}
+
+[b-x0adpbawup] .services .services__item {
+    max-width: 50%;
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 50%;
+    flex: 0 0 50%;
+    padding: 0 35px;
+}
+
+@media (max-width: 575px) {
+    [b-x0adpbawup] .services .services__item {
+        max-width: 100%;
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        margin-bottom: 30px;
+    }
+}
+
+[b-x0adpbawup] .service {
+    text-align: center;
+}
+
+    [b-x0adpbawup] .service a {
+        text-decoration: none;
+    }
+
+    [b-x0adpbawup] .service h3 {
+        font-weight: bold !important;
+        text-transform: uppercase;
+        line-height: 1.11;
+        letter-spacing: -0.03em;
+        margin-bottom: 35px;
+        font-size: 44px;
+    }
+
+@media (max-width: 767px), screen and (max-width: 812px) and (orientation: landscape) {
+    [b-x0adpbawup] .service h3 {
+        margin-bottom: 20px;
+    }
+}
+
+[b-x0adpbawup] .service .service__image {
+    margin-bottom: 20px;
+    min-height: 231px;
+}
+
+[b-x0adpbawup] .service .service__content {
+    font-size: 18px;
+    line-height: 1.39;
+    font-weight: 300;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+@media (max-width: 575px) {
+    [b-x0adpbawup] .service .service__content {
+        font-size: 16px;
+    }
+}
+
+[b-x0adpbawup] .service .service__content p {
+    margin-bottom: 27px;
+}

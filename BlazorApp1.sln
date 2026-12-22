@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.12002.237
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp1", "BlazorApp1\BlazorApp1.csproj", "{1405CF57-0BC3-448D-A7A1-420604EAB9BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "WebApplication1\WebApplication1.csproj", "{F8E31755-C5B9-4A58-BF42-B69A719C9E21}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{50D858AC-EB09-48EF-9460-069DE523B954}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1405CF57-0BC3-448D-A7A1-420604EAB9BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1405CF57-0BC3-448D-A7A1-420604EAB9BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1405CF57-0BC3-448D-A7A1-420604EAB9BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1405CF57-0BC3-448D-A7A1-420604EAB9BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8E31755-C5B9-4A58-BF42-B69A719C9E21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8E31755-C5B9-4A58-BF42-B69A719C9E21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8E31755-C5B9-4A58-BF42-B69A719C9E21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8E31755-C5B9-4A58-BF42-B69A719C9E21}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D66BAD21-D259-4EB8-A2FC-4818216D29EE}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="71.002" height="70.999" viewBox="0 0 71.002 70.999">
+  <defs>
+    <linearGradient id="linear-gradient" x1="-0.079" x2="1.079" y2="0.795" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#46c2ff"/>
+      <stop offset="0.448" stop-color="#41ffff"/>
+      <stop offset="1" stop-color="#40ffa8"/>
+    </linearGradient>
+  </defs>
+  <path id="Union_19" data-name="Union 19" d="M15120.68,4980.211a35.637,35.637,0,1,1,13.82,2.788A35.361,35.361,0,0,1,15120.68,4980.211Zm-19.871-32.713a33.692,33.692,0,1,0,33.691-33.689A33.733,33.733,0,0,0,15100.809,4947.5Zm25.746-13.235,21.914,13.235-21.914,13.239Z" transform="translate(-15099 -4912.001)" fill="url(#linear-gradient)"/>
+</svg>

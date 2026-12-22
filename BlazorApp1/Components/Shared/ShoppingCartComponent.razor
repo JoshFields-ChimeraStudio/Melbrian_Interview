@@ -1,0 +1,57 @@
+﻿
+<div class="checkout__content">
+    <div class="checkout__entry">
+    </div><!-- /.checkout__entry -->
+
+    <div class="cards checkout__cards">
+        @foreach (var item in ShoppingCart.Items)
+        {
+            switch (item.Type)
+            {
+                case ProductTypes.Subscription:
+                    <SubscriptionCard CartItem="item" CanRemove="!ShoppingCart.Items.Any(i => i.Type != ProductTypes.Subscription)" IsProcessing="IsProcessing"></SubscriptionCard>
+                    break;
+                case ProductTypes.VirtualMachine:
+                case ProductTypes.CustomVirtualMachine:
+                    <VirtualMachineCard CartItem="item" IsProcessing="IsProcessing"></VirtualMachineCard>
+                    break;
+            }
+        }
+    </div><!-- /.cards checkout__cards -->
+
+    <div class="checkout__code">
+        <div class="form__row">
+            <label for="promo-code" class="form__label">
+                Enter Promo Code:
+            </label>
+
+            <div class="form__controls promocodes">
+                @if (IsProcessing)
+                {
+                    <label type="text" id="promo-code" name="promo-code" class="field-square"></label>
+                    <label class="btn btn--blue">Apply</label>
+                }
+                else
+                {
+                    <input type="text" id="promo-code" name="promo-code" class="field-square">
+                    <a class="btn btn--blue">Apply</a>
+                }
+            </div><!-- /.form__controls -->
+
+            <span class="form__error">
+ 
+            </span>
+        </div><!-- /.form__row -->
+    </div><!-- /.checkout__code -->
+
+    <div class="checkout__meta">
+        <span>
+
+            <a href="/termsofuse">Terms of Use</a>
+
+            <small>|</small>
+
+            <a href="/privacypolicy">Privacy Policy</a>
+        </span>
+    </div><!-- /.checkout__meta -->
+</div><!-- /.checkout__content -->

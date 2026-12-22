@@ -1,0 +1,45 @@
+﻿@* One resource on the custom server builder: a slider for quick changes and a number box for exact values. *@
+
+<div class="resource @(string.IsNullOrEmpty(Error) ? "" : "resource--error")">
+    <div class="resource__head">
+        <MudIcon Icon="@Icon" Size="Size.Small" Class="resource__icon" />
+
+        <span class="resource__label" id="@LabelId">@Label</span>
+
+        <MudNumericField T="int"
+                         Value="Value"
+                         ValueChanged="OnValueChanged"
+                         Min="Range.Min"
+                         Max="Range.Max"
+                         Step="Range.Step"
+                         Disabled="Disabled"
+                         Variant="Variant.Outlined"
+                         Margin="Margin.Dense"
+                         HideSpinButtons="true"
+                         Adornment="Adornment.End"
+                         AdornmentText="@Range.Unit"
+                         Class="resource__input"
+                         aria-labelledby="@LabelId" />
+    </div>
+
+    <MudSlider T="int"
+               Value="Value"
+               ValueChanged="OnValueChanged"
+               Min="Range.Min"
+               Max="Range.Max"
+               Step="Range.Step"
+               Disabled="Disabled"
+               Color="Color.Primary"
+               aria-labelledby="@LabelId" />
+
+    <div class="resource__scale">
+        <span>@Range.Min @Range.Unit</span>
+        <span>@Currency.Format(Range.PricePerUnit) per @Range.Unit</span>
+        <span>@Range.Max @Range.Unit</span>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Error))
+    {
+        <div class="resource__error" role="alert">@Error</div>
+    }
+</div>

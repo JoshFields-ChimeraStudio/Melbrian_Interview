@@ -1,0 +1,45 @@
+﻿.resource {
+    padding: 18px 0 14px;
+    border-bottom: 1px solid #EDF1F5;
+}
+
+.resource__head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 2px;
+}
+
+::deep .resource__icon {
+    color: #16B8C2;
+}
+
+.resource__label {
+    font-size: 18px;
+    font-weight: 700;
+    color: #252C34;
+}
+
+::deep .resource__input {
+    margin: 0 0 0 auto !important;
+    max-width: 130px;
+    flex: 0 0 130px;
+}
+
+.resource__scale {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    opacity: .6;
+}
+
+.resource__error {
+    color: #FF475A;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.resource--error .resource__label,
+.resource--error ::deep .resource__icon {
+    color: #FF475A;
+}

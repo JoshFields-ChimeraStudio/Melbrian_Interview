@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="143.221" height="151.646" viewBox="0 0 143.221 151.646">
+  <defs>
+    <filter id="Icon_ionic-md-pin" x="0" y="0" width="143.221" height="151.646" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="18.5" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Icon_ionic-md-pin)">
+    <path id="Icon_ionic-md-pin-2" data-name="Icon ionic-md-pin" d="M22.86,2.25A16,16,0,0,0,6.75,18.038C6.75,29.879,22.86,42.9,22.86,42.9s16.11-13.016,16.11-24.857A16,16,0,0,0,22.86,2.25Zm0,21.427a5.64,5.64,0,1,1,5.754-5.639A5.642,5.642,0,0,1,22.86,23.677Z" transform="translate(48.75 50.25)" fill="#d0eeec"/>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+﻿@page "/services/hosting"
+
+<div>
+    <div class="hero hero--dif">
+        <div class="shell">
+            <div class="hero__inner">
+                <h2 data-text="Game Hosting">Game Hosting</h2>
+
+                <p>Choose from any of our pre-defined servers or create a server that suits your needs.</p>
+            </div><!-- /.hero__inner -->
+
+            <div class="hero__background">
+                <img src="assets/images/temp/background2.png" alt="">
+            </div><!-- /.hero__background -->
+        </div><!-- /.shell -->
+    </div><!-- /.hero -->
+
+    <section class="section-boxes section-boxes--alt">
+        <div class="shell shell--medium-alt">
+            <div class="section__inner">
+                <div class="boxes boxes--alt section__boxes">
+                    <div class="boxes__items">
+                        @if (VMs != null)
+                        {
+                            if (VMs.VMs.Count == 0)
+                            {
+                                <p>: ( It looks like we do not have any servers available at that location.</p>
+                            }
+                            else
+                            {
+                                foreach (var product in VMs.VMs)
+                                {
+                                    var subscription = SubsDTO.Subs.FirstOrDefault(s => s.Id == product.SubscriptionId);
+                                    <ServerComponent Model="product"
+                                                     Subscription="subscription" />
+                                }
+                            }
+                        }
+                    </div><!-- /.boxes__items -->
+                </div><!-- /.boxes -->
+            </div><!-- /.section__inner -->
+        </div><!-- /.shell -->
+    </section><!-- /.section-boxes -->
+
+    <CustomServerBuilder/>
+</div>

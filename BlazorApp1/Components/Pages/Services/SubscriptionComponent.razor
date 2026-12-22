@@ -1,0 +1,85 @@
+﻿@using System.Globalization
+
+<div class="boxes__item">
+    <div class="box @IsSelected @IsUpgrade">
+        <a>
+            <div class="box__image">
+                <img src="@Subscription.ImageUrl" alt="@Subscription.ImageText">
+            </div><!-- /.box__image -->
+
+            <div class="box__content">
+                <h4>@Subscription.Name</h4>
+
+                <p>@Subscription.Description</p>
+
+                @if (IsEnabled() && Subscription.Discount > 0M)
+                {
+                    var UpgradeCost = Subscription.PricePerUnit - Subscription.Discount;
+                    <span class="box__price-old">
+                        @Subscription.PricePerUnit.ToString("C", CultureInfo.CreateSpecificCulture("en-US"))
+                    </span>
+
+                    <span class="box__price">
+                        <span>
+                            Upgrade for:
+                        </span>
+
+                        <strong></strong>
+
+                        <strong>@UpgradeCost.ToString("C", CultureInfo.CreateSpecificCulture("en-US"))</strong>
+
+                        <small>per month</small>
+                    </span>
+                }
+                else
+                {
+                    <span class="box__price">
+                        <strong>@Subscription.PricePerUnit.ToString("C", CultureInfo.CreateSpecificCulture("en-US"))</strong>
+
+                        <small>per month</small>
+                    </span>
+                }
+
+                <div class="box__actions">
+                    @if (IsEnabled())
+                    {
+                        if (IsInCart())
+                        {
+                            <span class="btn btn--blue btn--short" @onclick="@RemoveFromCart">
+                                Selected
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="btn btn--red btn--short" @onclick="@AddToCart">Select</span>
+
+                            <span class="btn btn--red btn--short" @onclick="@AddToCart">Upgrade</span>
+                        }
+                    }
+                    else
+                    {
+                        @if (OnAccount())
+                        {
+                            <span class="btn btn--blue btn--short">
+                                Purchased
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="btn btn--gray btn--short disabled">
+                                Unavailable
+                            </span>
+                        }
+                    }
+                </div><!-- /.box__actions -->
+            </div><!-- /.box__content -->
+            @*TODO: We should actually base this off of user purchases*@
+            @if (Subscription.IsUnlimited)
+            {
+                <div class="box__meta" style="background-image: url('assets/images/temp/meta.png');">
+                    <span>Most Popular</span>
+                </div>
+            }
+        </a>
+    </div><!-- /.box -->
+</div><!-- /.boxes__item -->

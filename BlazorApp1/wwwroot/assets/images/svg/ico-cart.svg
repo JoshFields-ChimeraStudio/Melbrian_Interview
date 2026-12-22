@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120.378" height="99.341" viewBox="0 0 120.378 99.341">
+  <g id="Group_4653" data-name="Group 4653" transform="translate(-894.402 -249.282)">
+    <g id="Icon_feather-shopping-cart" data-name="Icon feather-shopping-cart" transform="translate(898.402 261.037)">
+      <path id="Path_5386" data-name="Path 5386" d="M19.675,33.837A3.837,3.837,0,1,1,15.837,30,3.837,3.837,0,0,1,19.675,33.837Z" transform="translate(14.862 42.911)" fill="none" stroke="#edf1f5" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"/>
+      <path id="Path_5387" data-name="Path 5387" d="M36.175,33.837A3.837,3.837,0,1,1,32.337,30,3.837,3.837,0,0,1,36.175,33.837Z" transform="translate(40.574 42.911)" fill="none" stroke="#edf1f5" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"/>
+      <path id="Path_5388" data-name="Path 5388" d="M1.5,1.5H16.85L27.134,52.883a7.675,7.675,0,0,0,7.675,6.178h37.3a7.675,7.675,0,0,0,7.675-6.178l6.14-32.2H20.687" transform="translate(-1.5 -1.5)" fill="none" stroke="#edf1f5" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    </g>
+    <g id="Ellipse_144" data-name="Ellipse 144" transform="translate(964.78 249.282)" fill="#edf1f5" stroke="#fff" stroke-width="6">
+      <ellipse cx="25" cy="24.5" rx="25" ry="24.5" stroke="none"/>
+      <ellipse cx="25" cy="24.5" rx="22" ry="21.5" fill="none"/>
+    </g>
+    <path id="Path_5389" data-name="Path 5389" d="M.158.593c4.854,0,6.182-3.806,6.182-8.558,0-4.828-1.328-8.635-6.182-8.635-4.879,0-6.233,3.806-6.233,8.635C-6.075-3.214-4.721.593.158.593Zm0-3.117c-2.171,0-2.836-2.4-2.836-5.441,0-3.091.664-5.518,2.836-5.518,2.146,0,2.785,2.427,2.785,5.518C2.943-4.925,2.3-2.524.158-2.524Z" transform="translate(990.219 282.042)" fill="#3d4853" opacity="0.2"/>
+  </g>
+</svg>

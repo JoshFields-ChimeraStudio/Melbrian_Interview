@@ -1,0 +1,21 @@
+﻿<div class="checkout-dialog">
+    <MudDialog>
+        <DialogContent>
+            <div class="checkout js-checkout ">
+                <div class="form-checkout">
+                    <div class="form__inner">
+                        <div class="checkout__inner">
+                            @if(cartLoading)
+                            {
+                            }
+                            else
+                            {
+                                <ShoppingCartComponent ShoppingCart="shoppingCart" IsProcessing="IsProcessing"></ShoppingCartComponent>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </DialogContent>
+    </MudDialog>
+</div>

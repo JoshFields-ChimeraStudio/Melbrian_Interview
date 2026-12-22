@@ -1,0 +1,59 @@
+﻿@* "Build your own server" section of the Hosting page. Prices always come from the server's quote. *@
+
+<section class="builder" id="custom-server">
+    <div class="builder__shell">
+        <div class="builder__grid">
+            <div class="builder__panel">
+                Hello World!
+            </div>
+
+            <aside class="builder__summary" aria-label="Your custom server">
+
+                <div class="builder__price @(IsQuoteStale ? "builder__price--stale" : "")" aria-live="polite">
+                </div>
+
+                <div class="builder__progress">
+                    @if (IsQuoting)
+                    {
+                        <MudProgressLinear Indeterminate="true" Color="Color.Primary" Size="Size.Small" />
+                    }
+                </div>
+
+                @if (Quote?.IsValid == true)
+                {
+                    <details class="builder__breakdown">
+                    </details>
+                }
+
+                <div class="builder__actions">
+                    <div class="builder__qty" role="group" aria-label="Quantity">
+                        <MudIconButton Icon="@Icons.Material.Filled.Remove"
+                                        Size="Size.Small"
+                                        Disabled="@(IsAdding || Quantity <= 1)"
+                                        OnClick="DecreaseQuantity"
+                                        aria-label="Decrease quantity" />
+                        <span>@Quantity</span>
+                        <MudIconButton Icon="@Icons.Material.Filled.Add"
+                                        Size="Size.Small"
+                                        Disabled="@(IsAdding || Quantity >= MaxQuantity)"
+                                        OnClick="IncreaseQuantity"
+                                        aria-label="Increase quantity" />
+                    </div>
+
+                    <MudButton Variant="Variant.Filled"
+                                Class="builder__add"
+                                StartIcon="@Icons.Material.Filled.AddShoppingCart"
+                                Disabled="!CanAddToCart"
+                                OnClick="AddToCart">
+                        @(IsAdding ? "Adding..." : "Add to Cart")
+                    </MudButton>
+                </div>
+
+                @if (Quantity > 1 && Quote?.IsValid == true && !IsQuoteStale)
+                {
+                    <small class="builder__total">@Quantity servers: @Currency.Format(Quote.UnitPrice * Quantity) per month</small>
+                }
+            </aside>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,38 @@
+﻿<div>
+<MudAppBar Fixed="true" Class="nav-bar">
+    <MudLink Href="" Underline="Underline.None"><MudImage Src="assets/images/logo.svg" Alt="Quetz" Width="125" Height="80" Class="ml-20" /></MudLink>
+    <MudSpacer />
+    <MudElement HtmlTag="div" Class="main-nav">
+        <MudLink Href="" Underline="Underline.None" Class="mr-6">Home</MudLink>
+        <MudMenu Class="pr-6" ActivationEvent="@MouseEvent.MouseOver">
+            <ActivatorContent>
+                <MudText>Services</MudText><MudIcon Icon="@Icons.Material.Filled.KeyboardArrowDown"></MudIcon>
+            </ActivatorContent>
+            <ChildContent>
+                <div class="nav-mudmenu-list">
+                    <MudMenuItem Class="mt-2"><MudLink Href="services/subscriptions" Underline="Underline.None">Subscriptions</MudLink></MudMenuItem>
+                    <MudMenuItem Class=""><MudLink Href="services/hosting" Underline="Underline.None">Hosting</MudLink></MudMenuItem>
+                </div>
+            </ChildContent>
+        </MudMenu>
+
+        <MudBadge Content="@(Cart?.Items?.Count)" Visible="@(Cart?.Items?.Count > 0 ? true : false)"
+                    Overlap="true" Bordered="false" Origin="Origin.BottomRight" Class="@CartBadgeClass()">
+            <MudIconButton Icon="fa-solid fa-cart-shopping" Size="Size.Small" OnClick="OpenCheckout" />
+        </MudBadge>
+
+        <MudMenu Class="mr-20" ActivationEvent="@MouseEvent.MouseOver">
+            <ActivatorContent>
+                <MudAvatar>
+                    <MudIcon Icon="fa-regular fa-user" />
+                    @* <MudImage Src="images/toiletvisit.jpg" /> *@
+                </MudAvatar>
+            </ActivatorContent>
+            <ChildContent>
+                <div class="nav-mudmenu-list">
+                </div>
+            </ChildContent>
+        </MudMenu>
+    </MudElement>
+</MudAppBar>
+</div>

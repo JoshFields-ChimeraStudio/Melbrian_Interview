@@ -1,0 +1,271 @@
+﻿/* Teal brand accent for the sliders, inputs and progress bars in this section. */
+.builder {
+    --mud-palette-primary: #16B8C2;
+    --mud-palette-primary-rgb: 22,184,194;
+    --mud-palette-primary-darken: #11959D;
+    background-color: #F6FAFD;
+    padding: 0 0 142px;
+}
+
+.builder__shell {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.builder__head {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+    .builder__head h5 {
+        color: #16B8C2;
+        text-transform: uppercase;
+        font-weight: 300;
+        letter-spacing: 0.12em;
+        font-size: 16px;
+        margin: 0 0 4px;
+    }
+
+    .builder__head h2 {
+        color: #252C34;
+        font-size: 56px;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin: 0 0 12px;
+    }
+
+    .builder__head p {
+        font-size: 18px;
+        font-weight: 300;
+        opacity: .8;
+        margin: 0;
+    }
+
+.builder__loading {
+    display: flex;
+    justify-content: center;
+    padding: 48px 0;
+}
+
+::deep .builder__alert {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.builder__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr);
+    gap: 32px;
+    align-items: start;
+}
+
+.builder__panel,
+.builder__summary {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 16px 17px 18px rgba(0, 0, 0, 0.02);
+    padding: 32px;
+}
+
+.builder__summary {
+    position: sticky;
+    top: 96px;
+    text-align: center;
+}
+
+.builder__presets {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #EDF1F5;
+}
+
+.builder__presets-label {
+    font-weight: 700;
+    margin-right: 4px;
+}
+
+::deep .builder__preset {
+    border-radius: 20px;
+    text-transform: none;
+}
+
+.builder__hint {
+    font-size: 14px;
+    opacity: .7;
+    margin: 16px 0 0;
+}
+
+.builder__summary-image {
+    max-height: 110px;
+    margin-bottom: 8px;
+}
+
+.builder__summary h4 {
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+}
+
+.builder__specs {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    text-align: left;
+}
+
+    .builder__specs li {
+        background-color: #F6FAFD;
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .builder__specs strong {
+        display: block;
+        font-size: 18px;
+    }
+
+.builder__plan {
+    margin-bottom: 16px;
+}
+
+.builder__price {
+    min-height: 92px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: opacity .2s;
+}
+
+.builder__price--stale {
+    opacity: .45;
+}
+
+    .builder__price strong {
+        font-size: 50px;
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        color: #252C34;
+    }
+
+    .builder__price small {
+        font-size: 16px;
+        font-weight: 300;
+    }
+
+.builder__price-invalid {
+    color: #FF475A;
+}
+
+/* Fixed height so the progress bar appearing doesn't move the layout. */
+.builder__progress {
+    height: 4px;
+    margin-bottom: 16px;
+}
+
+.builder__breakdown {
+    text-align: left;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+    .builder__breakdown summary {
+        cursor: pointer;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    .builder__breakdown table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .builder__breakdown td {
+        padding: 4px 0;
+        border-bottom: 1px solid #EDF1F5;
+    }
+
+        .builder__breakdown td:not(:first-child) {
+            text-align: right;
+            white-space: nowrap;
+            padding-left: 8px;
+        }
+
+.builder__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.builder__qty {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    padding: 0 4px;
+    border: 1px solid #B5BEC5;
+    border-radius: 31px;
+}
+
+    .builder__qty span {
+        min-width: 32px;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+::deep .builder__add {
+    height: 50px;
+    padding: 0 32px;
+    border-radius: 30px;
+    background-color: #FF475A;
+    color: #fff;
+    font-size: 18px;
+    letter-spacing: 0.04em;
+    text-transform: none;
+    box-shadow: none;
+}
+
+    ::deep .builder__add:hover {
+        background-color: #E83A4D;
+    }
+
+.builder__total {
+    display: block;
+    margin-top: 10px;
+    opacity: .7;
+}
+
+@media (max-width: 1023px) {
+    .builder__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .builder__summary {
+        position: static;
+    }
+
+    .builder__head h2 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 767px) {
+    .builder {
+        padding-bottom: 50px;
+    }
+
+    .builder__panel,
+    .builder__summary {
+        padding: 20px;
+    }
+}

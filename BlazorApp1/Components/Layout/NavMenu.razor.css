@@ -1,0 +1,145 @@
+
+::deep .nav-bar .mobile-nav {
+    display: none;
+}
+
+::deep .nav-bar .main-nav {
+    display: block;
+}
+
+@media (max-width: 1023px) {
+    ::deep .nav-bar .mobile-nav {
+        display: block;
+    }
+
+    ::deep .nav-bar .main-nav {
+        display: none;
+    }
+}
+
+::deep .nav-bar a {
+    color: #fff !important;
+}
+
+    ::deep .nav-bar a:hover {
+        color: #EF1A53 !important;
+    }
+
+::deep .nav-bar .mud-menu-activator {
+    color: #fff !important;
+}
+
+    ::deep .nav-bar .mud-menu-activator:hover {
+        color: #EF1A53 !important;
+    }
+
+::deep .nav-bar .mud-icon-button {
+    color: #fff !important;
+}
+
+    ::deep .nav-bar .mud-icon-button:hover {
+        color: #EF1A53 !important;
+    }
+
+::deep .nav-bar .mud-button {
+    color: #fff !important;
+    background-color: #FF475A !important;
+    border: 1px solid #FF475A !important;
+    border-radius: 30px;
+}
+
+    ::deep .nav-bar .mud-button:hover {
+        color: #FF475A !important;
+        background-color: transparent !important;
+    }
+
+::deep .nav-drawer .mud-nav-item {
+    color: #fff !important;
+}
+
+    ::deep .nav-drawer .mud-nav-item:hover {
+        color: #EF1A53 !important;
+    }
+
+    ::deep .nav-drawer .mud-nav-item .mud-nav-link.active:not(.mud-nav-link-disabled) {
+        color: #EF1A53 !important;
+        background-color: transparent !important
+    }
+
+
+::deep .nav-drawer .mud-nav-group {
+    color: #fff !important;
+}
+
+    ::deep .nav-drawer .mud-nav-group .mud-nav-link:hover {
+        color: #EF1A53 !important;
+    }
+
+::deep .nav-bar .mud-badge-root .mud-badge-wrapper .mud-badge {
+    background-color: #FF475A !important;
+    color: #fff !important;
+    -webkit-animation-duration: 2s !important;
+    animation-duration: 2s !important;
+    -webkit-transition: width .2s, height .2s, visibility .3s, -webkit-transform .4s !important;
+    transition: width .2s, height .2s, visibility .3s, -webkit-transform .4s !important;
+    -o-transition: transform .4s, width .2s, height .2s, visibility .3s !important;
+    transition: transform .4s, width .2s, height .2s, visibility .3s !important;
+    transition: transform .4s, width .2s, height .2s, visibility .3s, -webkit-transform .4s !important;
+}
+
+::deep .nav-bar .mud-badge-root.add-product .mud-badge-wrapper .mud-badge {
+    -webkit-animation-name: pulse;
+    animation-name: pulse;
+}
+
+@-webkit-keyframes pulse {
+    0% {
+        -webkit-box-shadow: 0 0 0 0 rgba(255, 71, 90, 0.4);
+        box-shadow: 0 0 0 0 rgba(255, 71, 90, 0.4);
+        opacity: 0;
+    }
+
+    25% {
+        font-size: 18px;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    70% {
+        -webkit-box-shadow: 0 0 0 10px rgba(255, 71, 90, 0);
+        box-shadow: 0 0 0 10px rgba(255, 71, 90, 0);
+    }
+
+    100% {
+        -webkit-box-shadow: 0 0 0 0 rgba(255, 71, 90, 0);
+        box-shadow: 0 0 0 0 rgba(255, 71, 90, 0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        -webkit-box-shadow: 0 0 0 0 rgba(255, 71, 90, 0.4);
+        box-shadow: 0 0 0 0 rgba(255, 71, 90, 0.4);
+        opacity: 0;
+    }
+
+    25% {
+        font-size: 18px;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    70% {
+        -webkit-box-shadow: 0 0 0 10px rgba(255, 71, 90, 0);
+        box-shadow: 0 0 0 10px rgba(255, 71, 90, 0);
+    }
+
+    100% {
+        -webkit-box-shadow: 0 0 0 0 rgba(255, 71, 90, 0);
+        box-shadow: 0 0 0 0 rgba(255, 71, 90, 0);
+    }
+}

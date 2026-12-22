@@ -1,0 +1,24 @@
+@WebApplication1_HostAddress = http://localhost:5012
+
+GET {{WebApplication1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+### Custom server builder: limits and unit prices
+GET {{WebApplication1_HostAddress}}/products/customvm
+Accept: application/json
+
+### Custom server builder: price a configuration
+POST {{WebApplication1_HostAddress}}/products/customvm/quote
+Content-Type: application/json
+
+{ "ram": 8, "cores": 4, "storage": 64, "backupStorage": 128 }
+
+### Custom server builder: an invalid configuration (returns IsValid = false with per-field errors)
+POST {{WebApplication1_HostAddress}}/products/customvm/quote
+Content-Type: application/json
+
+{ "ram": 40, "cores": 2, "storage": 30, "backupStorage": 512 }
+
+###

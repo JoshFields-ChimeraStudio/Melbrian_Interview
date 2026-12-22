@@ -1,0 +1,74 @@
+﻿
+
+<div class="boxes__item">
+    <div class="box box--alt">
+        <div class="form__inner">
+            <div class="box__image">
+                <img src="@Model.ImageUrl" alt="@Model.ImageText">
+            </div><!-- /.box__image -->
+
+            <div class="box__content">
+                <h4>@Model.Name</h4>
+
+                <p>@Model.Description</p>
+
+                <strong>@Model.PricePerUnit.ToString("C", CultureInfo.CreateSpecificCulture("en-US"))</strong>
+
+                <small>per month</small>
+
+                @if (Subscription != null)
+                {
+                    <div class="plan box__plan">
+                        <figure>
+                            <img src="@Subscription.ImageUrl" alt="@Subscription.ImageText">
+                        </figure>
+
+                        <div class="plan__content">
+                            <h6>
+                                @Subscription.Name Included
+                            </h6>
+
+                            <p>
+                                @Subscription.PricePerUnit.ToString("C", CultureInfo.CreateSpecificCulture("en-US"))
+                            </p>
+                        </div><!-- /.plan__content -->
+                    </div>
+
+                    <!-- /.plan -->
+                }
+
+                <div class="box__info">
+                    <p>
+                        @Model.Cores vCPUs
+                        <br />
+                        @Model.Ram GB RAM
+                        <br />
+                        @Model.Storage GB SDD
+                        <br />
+                        @Model.BackupStorage GB Backup SDD
+                    </p>
+                </div><!-- /.box__info -->
+            </div><!-- /.box__content -->
+
+            <div class="box__actions">
+                <div class="box__counter">
+                    <small class="minus js-minus disable-select" @onclick="@MinusQuantity">-</small>
+
+                    <input type="text" class="field-counter" @bind="Quantity" />
+
+                    <small class="plus js-plus disable-select" @onclick="@PlusQuantity">+</small>
+                </div><!-- /.box__counter -->
+
+                <a class="form__btn form__btn--submit btn btn--red btn--alt" @onclick="@AddToCart">Add to Cart</a>
+
+            </div>
+
+            @if (Model.ShowBanner)
+            {
+                <div class="box__meta" style="background-image: url('assets/images/temp/meta.png');">
+                    <span>@Model.BannerText</span>
+                </div>
+            }
+        </div>
+    </div><!-- /.box -->
+</div><!-- /.boxes__item -->

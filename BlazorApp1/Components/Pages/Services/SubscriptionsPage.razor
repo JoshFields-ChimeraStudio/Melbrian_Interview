@@ -1,0 +1,50 @@
+﻿@page "/services/subscriptions"
+    
+
+<div>
+    <div class="hero hero--dif">
+        <div class="shell">
+            <div class="hero__inner">
+                <h2 data-text="Game Subscriptions">Game Subscriptions</h2>
+
+                <p>Our subscriptions allow you to use our dashboard without using our hosting services.</p>
+
+            </div><!-- /.hero__inner -->
+
+            <div class="hero__background">
+                <img src="assets/images/temp/background2.png" alt="">
+            </div><!-- /.hero__background -->
+        </div><!-- /.shell -->
+    </div><!-- /.hero -->
+
+    <section class="section-boxes">
+        <div class="shell shell--medium">
+            <div class="section__inner">
+                <div class="boxes">
+                    <div class="boxes__items">
+
+                        @if (SubsDTO == null || SubsDTO.Subs == null)
+                        {
+                            <Loading></Loading>
+                        }
+                        else
+                        {
+                            if (SubsDTO.Subs.Count == 0)
+                            {
+                                <p>: ( There are currently no subscriptions available at this time.</p>
+                            }
+                            else
+                            {
+                                foreach (var subscription in SubsDTO.Subs)
+                                {
+                                    <SubscriptionComponent Subscription="subscription" />
+                                }
+                            }
+                        }
+
+                    </div><!-- /.boxes__items -->
+                </div><!-- /.boxes -->
+            </div><!-- /.section__inner -->
+        </div><!-- /.shell -->
+    </section><!-- /.section-boxes -->
+</div>

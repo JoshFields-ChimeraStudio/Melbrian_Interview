@@ -1,0 +1,75 @@
+﻿
+<div class="card">
+    <div class="card__image">
+        <img src="@ImageUrl" alt="@DisplayName">
+    </div><!-- /.card__image -->
+
+    <div class="card__content">
+        <span>@DisplayName</span>
+
+        <small class="card__specs">@Specs</small>
+
+        <div class="price">
+            @if (CartItem.Discount > 0M)
+            {
+                <div class="discounted">
+                    <strong>@CartItem.TotalPriceNoDiscount.ToString("C", CultureInfo.CreateSpecificCulture("en-US"))</strong>
+                </div>
+            }
+
+            <strong>@CartItem.TotalPrice.ToString("C", CultureInfo.CreateSpecificCulture("en-US"))</strong>
+        </div>
+    </div><!-- /.card__content -->
+
+    <div class="card__actions">
+        <div class="card__counter">
+            @if (IsProcessing)
+            {
+                <span class="minus js-minus disable-select">-</span>
+
+                <label type="text" class="field-coutner">@CartItem.Quantity</label>
+
+                <span class="plus js-plus disable-select">+</span>
+            }
+            else
+            {
+                <span class="minus js-minus disable-select" @onclick="@MinusQuantity">-</span>
+
+                <input type="text" class="field-coutner" @bind="CartItem.Quantity">
+
+                <span class="plus js-plus disable-select" @onclick="@PlusQuantity">+</span>
+            }
+        </div><!-- /.card__counter -->
+
+        <div class="card__meta">
+            <small></small>
+
+            <small></small>
+
+            <small></small>
+
+            <ul>
+                @if (IsProcessing)
+                {
+                    <li>
+                        <label>
+                            <img src="assets/images/svg/trash.svg" alt="">
+
+                            <span>Remove</span>
+                        </label>
+                    </li>
+                }
+                else
+                {
+                    <li>
+                        <a @onclick="Remove">
+                            <img src="assets/images/svg/trash.svg" alt="">
+
+                            <span>Remove</span>
+                        </a>
+                    </li>
+                }
+            </ul>
+        </div><!-- /.card__meta -->
+    </div><!-- /.card__actions -->
+</div><!-- /.card -->

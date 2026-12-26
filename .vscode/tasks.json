@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "detail": "Build both projects (dotnet build BlazorApp1.sln)",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/BlazorApp1.sln", "/property:GenerateFullPaths=true", "/consoleloggerparameters:NoSummary"],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}

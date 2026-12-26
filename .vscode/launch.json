@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "API (WebApplication1)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/WebApplication1/bin/Debug/net8.0/WebApplication1.dll",
+      "cwd": "${workspaceFolder}/WebApplication1",
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "https://localhost:7152;http://localhost:5012"
+      },
+      "stopAtEntry": false
+    },
+    {
+      "name": "Storefront (BlazorApp1)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/BlazorApp1/bin/Debug/net8.0/BlazorApp1.dll",
+      "cwd": "${workspaceFolder}/BlazorApp1",
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "https://localhost:7206;http://localhost:5272"
+      },
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "Now listening on:\\s+(https://\\S+)"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "API + Storefront",
+      "configurations": ["API (WebApplication1)", "Storefront (BlazorApp1)"],
+      "preLaunchTask": "build",
+      "stopAll": true
+    }
+  ]
+}
